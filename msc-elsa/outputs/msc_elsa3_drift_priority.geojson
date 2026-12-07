@@ -1,0 +1,107 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.32,
+          9.49
+        ]
+      },
+      "properties": {
+        "location": "Alappuzha Coast",
+        "simulated_particles_nearby": 0,
+        "coastal_sensitivity": 0.85,
+        "cleanup_priority_score": 0.297,
+        "priority_tier": "LOW"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.54,
+          8.93
+        ]
+      },
+      "properties": {
+        "location": "Kollam / Neendakara",
+        "simulated_particles_nearby": 0,
+        "coastal_sensitivity": 0.9,
+        "cleanup_priority_score": 0.315,
+        "priority_tier": "LOW"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7,
+          8.73
+        ]
+      },
+      "properties": {
+        "location": "Varkala Cliff/Beach",
+        "simulated_particles_nearby": 0,
+        "coastal_sensitivity": 0.88,
+        "cleanup_priority_score": 0.308,
+        "priority_tier": "LOW"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.97,
+          8.4
+        ]
+      },
+      "properties": {
+        "location": "Thiruvananthapuram / Kovalam",
+        "simulated_particles_nearby": 3,
+        "coastal_sensitivity": 0.92,
+        "cleanup_priority_score": 0.329,
+        "priority_tier": "LOW"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.55,
+          8.08
+        ]
+      },
+      "properties": {
+        "location": "Kanyakumari",
+        "simulated_particles_nearby": 2697,
+        "coastal_sensitivity": 0.95,
+        "cleanup_priority_score": 0.982,
+        "priority_tier": "HIGH"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.44,
+          9.15
+        ]
+      },
+      "properties": {
+        "location": "Dhanushkodi / Rameswaram",
+        "simulated_particles_nearby": 0,
+        "coastal_sensitivity": 0.96,
+        "cleanup_priority_score": 0.336,
+        "priority_tier": "LOW"
+      }
+    }
+  ]
+}

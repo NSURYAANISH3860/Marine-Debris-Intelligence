@@ -1,0 +1,10 @@
+numpy
+pandas
+scikit-learn
+joblib
+rasterio
+geopandas
+shapely
+streamlit
+folium
+streamlit-folium
